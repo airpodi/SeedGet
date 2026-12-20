@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "seedget",
+  "version": "${version}",
+  "name": "SeedGet",
+  "description": "Client-side structure finder framework for Minecraft Java.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "br.seedget.SeedGetClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
