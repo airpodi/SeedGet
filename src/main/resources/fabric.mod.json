@@ -1,9 +1,11 @@
+
 {
   "schemaVersion": 1,
   "id": "seedget",
   "version": "${version}",
   "name": "SeedGet",
-  "description": "Client-side structure finder framework for Minecraft Java.",
+  "description": "Localizador de estruturas para Minecraft Java.",
+  "icon": "assets/seedget/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": [
